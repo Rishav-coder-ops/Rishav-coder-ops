@@ -51,10 +51,11 @@ I'm a first-year B.Tech student and web developer who enjoys turning ideas into 
   <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
 </p>
 
-## Developer snapshot
+## GitHub at a glance
 
 <p>
-  <img src="./assets/developer-snapshot.svg" alt="Rishav's web developer snapshot: building useful web experiences, learning by shipping, and exploring automation and AI" width="720" />
+  <img height="175" src="./profile/stats.svg" alt="Rishav's GitHub statistics" />
+  <img height="175" src="./profile/top-langs.svg" alt="Rishav's top languages" />
 </p>
 
 ---
