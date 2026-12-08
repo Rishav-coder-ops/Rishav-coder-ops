@@ -51,11 +51,10 @@ I'm a first-year B.Tech student and web developer who enjoys turning ideas into 
   <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
 </p>
 
-## GitHub at a glance
+## Developer snapshot
 
 <p>
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Rishav-coder-ops&show_icons=true&hide_border=true&title_color=2563EB&icon_color=2563EB&text_color=334155&bg_color=ffffff" alt="Rishav's GitHub stats" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Rishav-coder-ops&layout=compact&hide_border=true&title_color=2563EB&text_color=334155&bg_color=ffffff" alt="Top languages" />
+  <img src="./assets/developer-snapshot.svg" alt="Rishav's web developer snapshot: building useful web experiences, learning by shipping, and exploring automation and AI" width="720" />
 </p>
 
 ---
