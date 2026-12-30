@@ -29,11 +29,6 @@ I'm a first-year B.Tech student and web developer who enjoys turning ideas into 
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h3>🤖 K-Prep Hackathon Bot</h3>
-      <p>An automated, India-focused hackathon discovery bot that sends timely Discord alerts—helping students find opportunities without the manual search.</p>
-      <a href="https://github.com/Rishav-coder-ops/kprep-hackathon-bot"><strong>View repository →</strong></a>
-    </td>
-    <td width="50%" valign="top">
       <h3>🌫️ Foggy</h3>
       <p>A GenAI assistant designed to help families understand and navigate winter smog and air pollution.</p>
       <a href="https://github.com/Rishav-coder-ops/foggy"><strong>View repository →</strong></a>
